@@ -77,10 +77,5 @@ Web-first room reconstruction and furniture planning workflow.
 
 ---
 
-## 👾 Pac-Man Contribution Graph
-
-(![Pac-Man Contribution Graph](https://raw.githubusercontent.com/sujallandge279-coder/sujallandge279-coder/output/<exact-filename>.svg))
-
----
 
 📫 Reach me: [LinkedIn](https://linkedin.com) · [Email](sujallandge279@gmail.com)
